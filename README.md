@@ -1,0 +1,1 @@
+Number Guessing Game is a simple Python-based console application where the computer randomly generates a number and the user tries to guess it. The program provides hints such as 'Too High' or 'Too Low' until the correct number is guessed. This project helped me understand Python basics, loops, conditional statements, user input handling, and random number generation
